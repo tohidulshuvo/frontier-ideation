@@ -188,6 +188,29 @@ nav{position:sticky;top:0;z-index:20;background:var(--paper);padding:12px 0 10px
 .card.dept h3{font-size:27px}
 @media (max-width:760px){.tree-grid-gap{margin-top:0}}
 
+/* go checklist */
+.go-progress{font-family:"Caveat",cursive;font-size:27px;font-weight:700;margin:10px 0 6px}
+.go-bar{height:12px;border:2px solid var(--ink);border-radius:999px;background:#fff;overflow:hidden;margin:0 0 12px}
+.go-bar i{display:block;height:100%;width:25%;background:var(--sage)}
+.go-list{list-style:none;margin:6px 0 2px;padding:0}
+.go-item{display:flex;align-items:center;gap:12px;padding:8px 2px;border-bottom:1.5px dashed rgba(58,54,44,.22)}
+.go-item:last-child{border-bottom:none}
+.go-box{flex:0 0 auto;width:26px;height:26px;border:2.5px solid var(--ink);border-radius:8px 3px 9px 4px/4px 9px 3px 8px;background:#fff;position:relative}
+.go-box.done{background:var(--sage);border-color:var(--sage)}
+.go-box.done::after{content:"";position:absolute;left:8px;top:3px;width:6px;height:12px;border-right:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(42deg)}
+.go-box.prog{border-color:#c98f2d;background:linear-gradient(to right,#e9b558 50%,#fff 50%)}
+.go-box.wait::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:var(--blue)}
+.go-box.todo{border-style:dashed;border-color:rgba(58,54,44,.5);background:transparent}
+.go-text{flex:1;font-size:15.5px}
+.go-text .note{color:var(--ink2);font-size:13.5px}
+.go-status{flex:0 0 auto;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.go-status.done{color:var(--sage)}
+.go-status.prog{color:#b57f22}
+.go-status.wait{color:var(--blue)}
+.go-status.todo{color:var(--ink2)}
+.go-finish{margin-top:14px;padding-top:12px;border-top:2.5px dashed var(--terra);text-align:center;font-family:"Caveat",cursive;font-size:27px;font-weight:700;color:var(--terra)}
+@media (max-width:760px){.go-item{gap:9px}.go-text{font-size:14.5px}.go-status{font-size:11px}}
+
 /* speakers + hall */
 .speakers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 @media (max-width:760px){.speakers{grid-template-columns:1fr 1fr}}
@@ -279,6 +302,29 @@ footer .hand{font-size:22px;color:var(--ink)}
       <li><strong>Gate 0</strong> — written answers from NUCB Student Affairs: the club route, the name, halls, guests, money, filming. Nothing is dated before this.</li>
       <li>Then, in order: the student survey, the club filing, the TED licence application. Each step only when the one before it is done.</li>
     </ul>
+  </div>
+
+  <div class="card">
+    <span class="chip terra">The gate</span>
+    <h3>The GO checklist</h3>
+    <p>Everything that must be true before we say this idea is a GO and start. When every box is ticked: file the club and begin.</p>
+    <p class="go-progress">3 of 12 ticked</p>
+    <div class="go-bar"><i></i></div>
+    <ul class="go-list">
+      <li class="go-item"><span class="go-box done"></span><span class="go-text">Plan and reports finished <span class="note">(18 Dec 2026)</span></span><span class="go-status done">Done</span></li>
+      <li class="go-item"><span class="go-box done"></span><span class="go-text">Plan shared with Toshihiro <span class="note">(18 Dec 2026)</span></span><span class="go-status done">Done</span></li>
+      <li class="go-item"><span class="go-box done"></span><span class="go-text">Toshihiro's reply received <span class="note">(18 Dec 2026)</span></span><span class="go-status done">Done</span></li>
+      <li class="go-item"><span class="go-box wait"></span><span class="go-text">Toshihiro agrees to co-lead — one year, light role <span class="note">(his answer is next)</span></span><span class="go-status wait">Waiting</span></li>
+      <li class="go-item"><span class="go-box todo"></span><span class="go-text">Gate 0 questions sent to NUCB Student Affairs <span class="note">(nothing has been put to NUCB yet)</span></span><span class="go-status todo">Not started</span></li>
+      <li class="go-item"><span class="go-box todo"></span><span class="go-text">Gate 0 written answers received</span><span class="go-status todo">Not started</span></li>
+      <li class="go-item"><span class="go-box todo"></span><span class="go-text">Advisor found — and that person agrees</span><span class="go-status todo">Not started</span></li>
+      <li class="go-item"><span class="go-box todo"></span><span class="go-text">Five founding members confirmed</span><span class="go-status todo">Not started</span></li>
+      <li class="go-item"><span class="go-box prog"></span><span class="go-text">Student survey prepared <span class="note">(package designed, not live)</span></span><span class="go-status prog">In progress</span></li>
+      <li class="go-item"><span class="go-box todo"></span><span class="go-text">Survey run — demand proven in both language groups</span><span class="go-status todo">Not started</span></li>
+      <li class="go-item"><span class="go-box prog"></span><span class="go-text">Club Activity Plan ready <span class="note">(draft exists in the application pack)</span></span><span class="go-status prog">In progress</span></li>
+      <li class="go-item"><span class="go-box prog"></span><span class="go-text">Club Management Proposal ready <span class="note">(draft summary exists)</span></span><span class="go-status prog">In progress</span></li>
+    </ul>
+    <div class="go-finish">All twelve ticked → file the club. That is the GO.</div>
   </div>
 
   <h3 class="hand" style="font-size:32px;margin:22px 0 12px">The idea in one page</h3>
