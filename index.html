@@ -176,6 +176,18 @@ nav{position:sticky;top:0;z-index:20;background:var(--paper);padding:12px 0 10px
   .tree-goi::before{left:9px;top:30px;width:19px;height:0;border-left:none;border-top:2.5px dashed rgba(58,54,44,.45)}
   .tree-goi::after{content:"";position:absolute;left:9px;top:0;bottom:0;border-left:2.5px dashed rgba(58,54,44,.45)}
 }
+/* team framework */
+.tree-summary{max-width:760px;margin:0 auto 20px;text-align:center}
+.tree-summary p{margin:2px 0;font-size:16px}
+.tree-advisor{max-width:560px;margin:0 auto}
+.tree-advisor .card{margin-bottom:0}
+.tree-note{text-align:center;color:var(--ink2);max-width:640px;margin:0 auto 14px;font-size:15px}
+.tree-grid-gap{margin-top:16px}
+.seats{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.seat{font-size:12px;font-weight:800;letter-spacing:.03em;padding:4px 10px;border:1.5px dashed var(--terra);color:var(--terra);border-radius:999px;background:rgba(255,255,255,.55);white-space:nowrap}
+.card.dept h3{font-size:27px}
+@media (max-width:760px){.tree-grid-gap{margin-top:0}}
+
 /* speakers + hall */
 .speakers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 @media (max-width:760px){.speakers{grid-template-columns:1fr 1fr}}
@@ -594,6 +606,10 @@ footer .hand{font-size:22px;color:var(--ink)}
     <p class="page-sub">Two founders, shared leadership across the language line — and the spots that are still honestly open. Nobody holds any role beyond what is written here.</p>
   </div>
 
+  <div class="card sage tree-summary">
+    <p><strong>Ten core roles at the top table</strong> — 2 leaders, 7 department leads, 1 advisor. <strong>Sixteen student leadership seats in all</strong>, counting deputies. Every role held for one year, with a trained successor.</p>
+  </div>
+
   <div class="tree">
     <div class="tree-root">
       <span class="chip terra">The root</span>
@@ -602,13 +618,22 @@ footer .hand{font-size:22px;color:var(--ink)}
     </div>
     <div class="tree-stem"></div>
 
+    <div class="tree-advisor">
+      <div class="card tree-open">
+        <span class="chip open">Advisor — open, to be found</span>
+        <h3>Faculty / Staff Advisor</h3>
+        <p>Oversight, permission and escalation — not day-to-day management. Required before any club filing. Not yet approached.</p>
+      </div>
+    </div>
+    <div class="tree-stem"></div>
+
     <div class="tree-founders">
       <div class="tree-branch">
         <div class="tree-stub terra"></div>
         <div class="tree-node terra">
-          <span class="chip terra">Founder</span>
+          <span class="chip terra">Leader 1 · Club Leader</span>
           <h3>Tohidul</h3>
-          <p>Building the structure first — so the project is real before it asks anything of anyone. His branches:</p>
+          <p>Vision, curation standards, English-language leadership. Building the structure first — so the project is real before it asks anything of anyone. His branches:</p>
         </div>
         <ul class="tree-kids terra">
           <li><div class="tree-kid"><strong>Building the whole structure</strong> — Dec 2026 – Apr 2027: documents, systems, this dashboard.</div></li>
@@ -621,9 +646,9 @@ footer .hand{font-size:22px;color:var(--ink)}
       <div class="tree-branch">
         <div class="tree-stub blue"></div>
         <div class="tree-node blue">
-          <span class="chip blue">Invited founding partner</span>
+          <span class="chip blue">Leader 2 · Japanese-speaking co-leader</span>
           <h3>Toshihiro</h3>
-          <p>Invited on 18 Dec 2026; his reply and Tohidul's counter-reply are on the Overview tab. The role offered is <strong>light by design</strong>. His branches:</p>
+          <p>Invited on 18 Dec 2026; his reply and Tohidul's counter-reply are on the Overview tab. The role offered is <strong>light by design</strong>. On the club form, the co-leader is proposed as <strong>Club Representative</strong>. His branches:</p>
         </div>
         <ul class="tree-kids blue">
           <li><div class="tree-kid"><strong>Go-ahead at key steps</strong> — standing together at the moments that need it.</div></li>
@@ -635,15 +660,86 @@ footer .hand{font-size:22px;color:var(--ink)}
   </div>
 
   <div class="tree-stem dashed"></div>
-  <h3 class="hand" style="font-size:32px;margin:4px 0 12px;text-align:center">Branches still to grow — honestly open</h3>
+  <h3 class="hand" style="font-size:32px;margin:4px 0 12px;text-align:center">The six departments — every seat open</h3>
+  <p class="tree-note">Department leads report to both leaders. Every lead works with a deputy — a leader-in-training, being trained to succeed them. These seats are filled by recruiting students as leaders.</p>
+
   <div class="tree-open-grid">
     <div class="tree-open-branch">
-      <div class="card tree-open">
-        <span class="chip open">Open — to be found</span>
-        <h3>Advisor</h3>
-        <p>One faculty or administrative staff advisor, found by the students, who agrees. Required before any club filing. Not yet approached.</p>
+      <div class="card tree-open dept">
+        <span class="chip open">Open — to be recruited</span>
+        <h3>Curation &amp; Coaching</h3>
+        <p>Idea talks, curation practice, speaking training, session quality.</p>
+        <div class="seats">
+          <span class="seat">Lead 1 — open</span>
+          <span class="seat">Lead 2 — open</span>
+          <span class="seat">Deputy — open</span>
+          <span class="seat">Deputy — open</span>
+        </div>
       </div>
     </div>
+    <div class="tree-open-branch">
+      <div class="card tree-open dept">
+        <span class="chip open">Open — to be recruited</span>
+        <h3>Operations &amp; People</h3>
+        <p>Sessions, rooms, attendance record, audience, volunteers.</p>
+        <div class="seats">
+          <span class="seat">Lead — open</span>
+          <span class="seat">Deputy — open</span>
+        </div>
+      </div>
+    </div>
+    <div class="tree-open-branch">
+      <div class="card tree-open dept">
+        <span class="chip open">Open — to be recruited</span>
+        <h3>Communications</h3>
+        <p>Bilingual notes, survey, posts, promotion, the proof file.</p>
+        <div class="seats">
+          <span class="seat">Lead — open</span>
+          <span class="seat">Deputy — open</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tree-open-grid tree-grid-gap">
+    <div class="tree-open-branch">
+      <div class="card tree-open dept">
+        <span class="chip open">Open — to be recruited</span>
+        <h3>Finance &amp; Partnerships</h3>
+        <p>Ledger, receipts, gates, external relationships within approved rules.</p>
+        <div class="seats">
+          <span class="seat">Lead — open</span>
+          <span class="seat">Deputy — open</span>
+        </div>
+      </div>
+    </div>
+    <div class="tree-open-branch">
+      <div class="card tree-open dept">
+        <span class="chip open">Open — to be recruited</span>
+        <h3>Production</h3>
+        <p>Room, sound, film and captions for the club's nights.</p>
+        <div class="seats">
+          <span class="seat">Lead — open</span>
+          <span class="seat">Deputy — open</span>
+        </div>
+      </div>
+    </div>
+    <div class="tree-open-branch">
+      <div class="card tree-open dept">
+        <span class="chip open">Open — to be recruited</span>
+        <h3>Ideation</h3>
+        <p>Runs the monthly Ideation Night.</p>
+        <div class="seats">
+          <span class="seat">Ideation Lead — open</span>
+          <span class="seat">Deputy — open</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tree-stem dashed"></div>
+  <h3 class="hand" style="font-size:32px;margin:4px 0 12px;text-align:center">The base of the tree</h3>
+  <div class="tree-open-grid">
     <div class="tree-open-branch">
       <div class="card tree-open">
         <span class="chip open">Open — to be found</span>
@@ -652,14 +748,20 @@ footer .hand{font-size:22px;color:var(--ink)}
       </div>
     </div>
     <div class="tree-open-branch">
+      <div class="card">
+        <span class="chip sage">The base</span>
+        <h3>Community members</h3>
+        <p>The biweekly club, in both languages, in every department — the community the whole tree exists for.</p>
+      </div>
+    </div>
+    <div class="tree-open-branch">
       <div class="card tree-open">
-        <span class="chip open">Open</span>
-        <h3>Club Representative</h3>
-        <p>Named on the Club Activity Plan alongside the Club Leader. Still unknown — and whether the advisor must be faculty or may be administrative staff is a Gate 0 question.</p>
+        <span class="chip open">To be recruited</span>
+        <h3>Event-day volunteers</h3>
+        <p>8–12 on the club's nights — trained, with one named supervisor each.</p>
       </div>
     </div>
   </div>
-
   <div class="tree-goi">
     <div class="card sage">
       <span class="chip sage">A separate ask, later</span>
@@ -668,7 +770,6 @@ footer .hand{font-size:22px;color:var(--ink)}
       <p><a class="dl-btn alt" href="goi-pitch.pdf" download>Download the professor pitch — 8 pages</a></p>
     </div>
   </div>
-
   <div class="card">
     <h3>Rules of the partnership</h3>
     <ul>
